@@ -1,6 +1,6 @@
-# LLM Console Clone
+# LLM Console
 
-A polished dark-themed LLM endpoint testing dashboard inspired by Devora's LLM Console UI.
+A polished dark-themed LLM endpoint testing dashboard inspired by Devora's LLM Console interface and workflow.
 
 ## Purpose
 
@@ -8,7 +8,7 @@ LLM Console is a lightweight developer console for configuring, testing, and val
 
 ## Features
 
-- Devora-style dark UI
+- Devora-inspired dark UI
 - Provider quick sync presets
 - Custom OpenAI-compatible endpoint testing
 - API key input with masked preview
@@ -126,7 +126,7 @@ LLM Console Result Viewer
 ```txt
 src/
 ├── App.tsx        # Provider presets, state, localStorage, request tester, UI
-├── App.css        # Devora-style dark UI and responsive layout
+├── App.css        # Devora-inspired dark UI and responsive layout
 ├── index.css      # Global theme and base styles
 └── main.tsx       # React entrypoint
 
@@ -145,6 +145,17 @@ npm run dev -- --host 0.0.0.0
 ```bash
 npm run build
 ```
+
+## Credits
+
+This project is inspired by the Devora LLM Console interface and workflow.
+
+Original reference:
+https://devora.my.id/llm-console
+
+Devora is a unified platform for organizing, automating, and managing connected tools and services.
+
+This project is not an official Devora product.
 
 ## Notes
 

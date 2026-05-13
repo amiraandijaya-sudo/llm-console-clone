@@ -171,7 +171,7 @@ function App() {
           <div>
             <p className="eyebrow">OpenAI-Compatible Endpoint Tester</p>
             <h1>LLM <span>Console</span></h1>
-            <p className="subtitle">Clone UI Devora-style. Endpoint structure fleksibel: pakai default tiap provider atau custom base URL sendiri.</p>
+            <p className="subtitle">Devora-inspired endpoint console. Use provider defaults or connect any custom OpenAI-compatible base URL.</p>
           </div>
           <div className="status-pill"><i /> Local Config</div>
         </div>
